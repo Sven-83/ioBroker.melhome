@@ -13,7 +13,7 @@ Status-Legende: ☐ offen · ◐ in Arbeit · ☑ erledigt
 - Phase 1 erledigt (Gerüst, Admin-UI). GitHub-Repo öffentlich seit 2026-10-15.
 - Phase 2 erledigt (nur gegen die simulierte Cloud getestet): Login, Token-Erneuerung, REST-Client, Parser, Connection-Manager. 84 Unit-Tests, Lint, Build und Integrationstest grün.
 - Entscheidungen von Sven (Details in api.md): State-Codes/Symbole wie Jäger-Dashboard (§5), Split entfällt (MELCloud Home kann es nicht, §5.4), kein Modell (nur Raumname), Tokens nur im RAM, Wiederverbindung in jeder Lage (§2.3), Außentemperatur in v1.
-- Autor: `Sven-83 <276080681+Sven-83@users.noreply.github.com>` (öffentlich sichtbar, mit Sven abgestimmt).
+- Autor: `Sven-83` (no mail address in the repo).
 - `reference/` und `CLAUDE.md` sind nur lokal von git ausgeschlossen (`.git/info/exclude`), weil sie die private Host-IP und Raumnamen enthalten.
 - Lesender Testlauf mit Svens Account am 2026-10-12 erfolgreich (Ergebnisse in api.md §9, Testdaten in `test/fixtures/live/`).
 - Phase 3 umgesetzt und getestet (nur gegen Fakes und echte Testdaten). Live-Test mit dem dev-server steht noch aus.

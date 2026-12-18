@@ -3,8 +3,7 @@
   "version": "0.0.1",
   "description": "Control Mitsubishi Electric air conditioners via MELCloud Home",
   "author": {
-    "name": "Sven-83",
-    "email": "276080681+Sven-83@users.noreply.github.com"
+    "name": "Sven-83"
   },
   "contributors": [],
   "homepage": "https://github.com/Sven-83/ioBroker.melhome",

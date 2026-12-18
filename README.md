@@ -149,7 +149,7 @@ MELCloud and Mitsubishi Electric are trademarks of their respective owners. Use 
 ## License
 MIT License
 
-Copyright (c) 2026 Sven-83 <276080681+Sven-83@users.noreply.github.com>
+Copyright (c) 2026 Sven-83
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
