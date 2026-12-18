@@ -49,6 +49,8 @@ html,body{
   min-height:100%;
   width:100%;
 }
+/* scrollbar in the colours of the page (desktop browsers; phones and tablets overlay it) */
+html{scrollbar-width:thin;scrollbar-color:var(--border-brass) transparent;}
 html,body{height:100%;overflow:hidden;}
 .wrap{
   padding:10px 12px 10px;
